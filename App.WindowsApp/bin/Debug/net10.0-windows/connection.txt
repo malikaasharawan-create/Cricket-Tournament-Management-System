@@ -1,0 +1,1 @@
+Server=localhost,1433;Database=CricketDB;User Id=sa;Password=Sql@12345;TrustServerCertificate=True;
